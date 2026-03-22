@@ -1,0 +1,5 @@
+{
+  "name": "Kinetic Atelier Explorer",
+  "description": "An interactive map-based AI coach and explorer for finding peak performance locations, healthy fuel, and recovery zones.",
+  "requestFramePermissions": ["geolocation"]
+}
